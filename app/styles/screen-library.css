@@ -1,0 +1,7 @@
+/* YouTube 2 — Library routes and Search. Tokens only; see DESIGN-SYSTEM.md.
+   These reuse .vgrid, .fr-list, .pr__playlists and .pr__subs on purpose: a
+   result list should not look different just because it arrived from search. */
+
+.lib .vgrid {
+  margin-top: var(--s-8);
+}

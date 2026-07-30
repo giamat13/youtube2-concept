@@ -1,0 +1,366 @@
+/* YouTube 2 — Watch page. Tokens only; see DESIGN-SYSTEM.md. */
+
+.watch {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 402px;
+  gap: var(--s-9);
+  align-items: start;
+}
+.watch__main {
+  min-width: 0;
+  max-width: var(--player-max);
+}
+
+/* --- Player extras ------------------------------------------------------ */
+.player__fallbackInner {
+  display: grid;
+  justify-items: center;
+  gap: var(--s-6);
+  max-width: 46ch;
+  padding: var(--s-9);
+  text-align: center;
+}
+.player__fallbackInner svg {
+  width: 48px;
+  height: 48px;
+  color: var(--brand);
+  opacity: 0.5;
+}
+.player__fallbackTitle {
+  font-size: var(--fs-title-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.player__fallbackNote {
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-3);
+}
+
+.player__captions {
+  position: absolute;
+  left: 50%;
+  bottom: var(--s-14);
+  transform: translateX(-50%);
+  max-width: 80%;
+  padding: var(--s-3) var(--s-6);
+  background: var(--overlay-chip);
+  border-radius: var(--r-sm);
+  color: var(--text-1);
+  font-size: var(--fs-body-lg);
+  text-align: center;
+}
+
+.player--theater {
+  border-radius: 0;
+  margin-inline: calc(var(--content-pad-x) * -1);
+}
+
+/* Filter / quality sheet under the player. */
+.player-sheet {
+  margin-top: var(--s-6);
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+}
+.player-sheet__title {
+  font-size: var(--fs-label);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+  margin-bottom: var(--s-6);
+}
+.player-sheet__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+}
+.player-sheet__grid .chip[aria-checked="true"] {
+  background: var(--brand);
+  border-color: transparent;
+  color: var(--brand-ink);
+}
+.player-sheet__note {
+  margin-top: var(--s-6);
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+
+/* --- Title + channel row ------------------------------------------------ */
+.watch__title {
+  margin-top: var(--s-7);
+  font-size: var(--fs-title-lg);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-title-lg);
+  color: var(--text-1);
+}
+
+.watch__chanrow {
+  display: flex;
+  align-items: center;
+  gap: var(--s-7);
+  flex-wrap: wrap;
+  margin-top: var(--s-7);
+}
+.watch__chan {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  color: inherit;
+  min-width: 0;
+}
+.watch__chan:hover {
+  color: inherit;
+}
+.watch__chanmeta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  min-width: 0;
+}
+.watch__channame {
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.watch__chansubs {
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+.watch__spacer {
+  flex: 1 1 auto;
+}
+.watch__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  flex-wrap: wrap;
+}
+
+.watch__votes {
+  display: flex;
+  align-items: center;
+  background: var(--surface-2);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-pill);
+  overflow: hidden;
+}
+.watch__vote {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  height: 36px;
+  padding: 0 var(--s-7);
+  color: var(--text-1);
+  font-size: var(--fs-label);
+  font-weight: var(--fw-medium);
+  transition: background var(--dur-fast) var(--ease-out), color var(--dur-instant) var(--ease-out);
+}
+.watch__vote svg {
+  width: 20px;
+  height: 20px;
+}
+.watch__vote:hover {
+  background: var(--surface-3);
+}
+.watch__vote[aria-pressed="true"] {
+  color: var(--brand);
+}
+.watch__votesep {
+  width: var(--border-width);
+  height: 20px;
+  background: var(--border);
+}
+
+/* --- Description -------------------------------------------------------- */
+.watch__desc {
+  margin-top: var(--s-8);
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+}
+.watch__descmeta {
+  display: flex;
+  align-items: center;
+  gap: var(--s-7);
+  flex-wrap: wrap;
+  font-size: var(--fs-body);
+  color: var(--text-2);
+}
+.watch__views {
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.watch__cat {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-4);
+  color: var(--text-2);
+}
+.watch__cat:hover {
+  color: var(--text-1);
+}
+.watch__catbadge {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: var(--r-xs);
+  background: var(--cat, var(--surface-2));
+  font-size: 12px;
+  line-height: 1;
+}
+.watch__descbody {
+  margin-top: var(--s-6);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-2);
+  white-space: pre-wrap;
+}
+
+/* --- Reactions list ----------------------------------------------------- */
+.watch__reactions {
+  margin-top: var(--s-10);
+}
+.rx-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+.rx {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-6);
+  padding: var(--s-6);
+  border-radius: var(--r-md);
+  transition: background var(--dur-fast) var(--ease-out);
+}
+.rx:hover {
+  background: var(--surface-0);
+}
+.rx__body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.rx__head {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-5);
+  flex-wrap: wrap;
+}
+.rx__who {
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.rx__at {
+  font-family: var(--font-mono);
+  font-size: var(--fs-meta);
+  color: var(--brand);
+  font-variant-numeric: tabular-nums;
+}
+.rx__at:hover {
+  color: var(--brand-hover);
+  text-decoration: underline;
+}
+.rx__when {
+  font-size: var(--fs-caption);
+  color: var(--text-3);
+}
+.rx__note {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  margin-top: var(--s-3);
+  font-size: var(--fs-body);
+  color: var(--text-2);
+}
+.rx__emoji {
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* --- React modal -------------------------------------------------------- */
+.rx-form__at {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  font-size: var(--fs-body-lg);
+  color: var(--text-2);
+  overflow-wrap: anywhere;
+}
+.rx-form__at strong {
+  font-family: var(--font-mono);
+  color: var(--brand);
+}
+.rx-form__nudge {
+  padding: var(--s-2) var(--s-5);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-pill);
+  font-size: var(--fs-caption);
+  color: var(--text-1);
+}
+.rx-form__nudge:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+.rx-form__emoji {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-4);
+  margin: var(--s-8) 0;
+}
+.rx-form__pick {
+  width: 44px;
+  height: 44px;
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+  font-size: 22px;
+  line-height: 1;
+  transition: border-color var(--dur-fast) var(--ease-out),
+    transform var(--dur-fast) var(--ease-spring);
+}
+.rx-form__pick:hover {
+  border-color: var(--brand);
+  transform: scale(1.08);
+}
+.rx-form__pick[aria-checked="true"] {
+  border-color: var(--brand);
+  background: var(--brand-veil);
+}
+
+/* --- Up next ------------------------------------------------------------ */
+.watch__side {
+  min-width: 0;
+}
+.watch__sidehead {
+  margin-bottom: var(--s-6);
+}
+.watch__side .vrow {
+  margin-bottom: var(--s-3);
+}
+
+@media (max-width: 1199px) {
+  .watch {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .watch__main {
+    max-width: none;
+  }
+}
+@media (max-width: 599px) {
+  .watch__chanrow {
+    gap: var(--s-6);
+  }
+  .watch__actions {
+    width: 100%;
+  }
+  .watch__actions .btn {
+    flex: 1 1 auto;
+  }
+  .player__captions {
+    bottom: var(--s-13);
+    font-size: var(--fs-body);
+  }
+}

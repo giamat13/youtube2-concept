@@ -1,0 +1,169 @@
+/* YouTube 2 — Friends screen. Tokens only; see DESIGN-SYSTEM.md. */
+
+.fr-sharing {
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+}
+
+.fr-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  margin-top: var(--s-8);
+}
+
+.fr-row {
+  display: grid;
+  grid-template-columns: minmax(200px, 260px) minmax(0, 1fr) auto;
+  gap: var(--s-9);
+  align-items: center;
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.fr-row:hover {
+  border-color: var(--border-strong);
+}
+.fr-row--compact {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.fr-row__id {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  min-width: 0;
+}
+.fr-row__name {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  min-width: 0;
+}
+.fr-row__display {
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+a.fr-row__display:hover {
+  color: var(--brand);
+}
+.fr-row__handle {
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+
+.fr-row__now {
+  min-width: 0;
+}
+.fr-row__watching {
+  display: flex;
+  align-items: center;
+  gap: var(--s-7);
+  min-width: 0;
+}
+.fr-row__watching .vrow {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0;
+}
+.fr-row__watching .vrow:hover {
+  background: none;
+}
+.fr-row__watching .vrow__thumb {
+  width: 120px;
+}
+.fr-row__quiet {
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+
+.fr-row__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  flex: 0 0 auto;
+}
+
+/* --- Add friends -------------------------------------------------------- */
+.fr-add {
+  display: grid;
+  gap: var(--s-10);
+  margin-top: var(--s-9);
+}
+.fr-add__block {
+  padding: var(--s-9);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-lg);
+}
+.fr-add__title {
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tr-h3);
+  color: var(--text-1);
+}
+.fr-add__hint {
+  max-width: 66ch;
+  margin-top: var(--s-4);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-3);
+}
+.fr-add__none {
+  margin-top: var(--s-8);
+}
+
+.fr-search {
+  position: relative;
+  margin-top: var(--s-7);
+  max-width: 480px;
+}
+.fr-search svg {
+  position: absolute;
+  left: var(--s-6);
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  transform: translateY(-50%);
+  color: var(--text-3);
+  pointer-events: none;
+}
+.fr-search .field {
+  padding-left: calc(var(--s-6) + 20px + var(--s-5));
+}
+
+@media (max-width: 1199px) {
+  .fr-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--s-7);
+  }
+  .fr-row__now {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 599px) {
+  .fr-row {
+    grid-template-columns: minmax(0, 1fr);
+    padding: var(--s-6);
+  }
+  .fr-row__actions {
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+  }
+  .fr-row__watching {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--s-6);
+  }
+  .fr-row__watching .vrow__thumb {
+    width: 100%;
+  }
+  .fr-add__block {
+    padding: var(--s-8) var(--s-7);
+  }
+}

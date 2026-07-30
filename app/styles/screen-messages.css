@@ -1,0 +1,268 @@
+/* YouTube 2 — Messages screen. Tokens only; see DESIGN-SYSTEM.md.
+   The reference screenshot runs the thread edge to edge with the chrome and
+   scrolls the message log, not the page. So this route takes over the content
+   column entirely: the column stops scrolling and stops padding, and the thread
+   owns its own overflow. */
+
+.app[data-route="messages"] .main {
+  overflow: hidden;
+}
+.app[data-route="messages"] .main__inner {
+  max-width: none;
+  height: 100%;
+  padding: 0;
+}
+
+.mp {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  grid-template-rows: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* --- Conversation list -------------------------------------------------- */
+.mp__list {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--surface-0);
+  border-right: var(--border-width) solid var(--border-strong);
+}
+.mp__listhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-6);
+  padding: var(--s-7);
+  border-bottom: var(--border-width) solid var(--border);
+}
+.mp__listtitle {
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tr-h3);
+  color: var(--text-1);
+}
+.mp__list ul {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: var(--s-4);
+}
+
+.mp__chat {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  padding: var(--s-5);
+  border-radius: var(--r-md);
+  color: inherit;
+  transition: background var(--dur-fast) var(--ease-out);
+}
+.mp__chat:hover {
+  background: var(--surface-2);
+  color: inherit;
+}
+.mp__chat.is-on {
+  background: var(--brand-surface);
+}
+.mp__chatbody {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+}
+.mp__chattop {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-5);
+  min-width: 0;
+}
+.mp__chatname {
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.mp__chattime {
+  flex: 0 0 auto;
+  font-size: var(--fs-caption);
+  color: var(--text-3);
+}
+.mp__chatprev {
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+.mp__groupav {
+  flex: 0 0 auto;
+}
+
+/* --- Thread ------------------------------------------------------------- */
+.mp__thread {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--surface-1);
+}
+
+.mp__head {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  padding: var(--s-6) var(--s-7);
+  flex: 0 0 auto;
+  background: var(--surface-0);
+  border-bottom: var(--border-width) solid var(--border-strong);
+}
+.mp__back {
+  display: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--r-circle);
+  color: var(--text-1);
+}
+.mp__back svg {
+  width: 24px;
+  height: 24px;
+}
+.mp__headmeta {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  min-width: 0;
+}
+.mp__headname {
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.mp__headsub {
+  font-size: var(--fs-caption);
+  color: var(--text-3);
+  text-align: left;
+}
+button.mp__headsub:hover {
+  color: var(--brand);
+  text-decoration: underline;
+}
+/* The reference renders the call icons in brand teal at a larger size. */
+.mp__callbtn {
+  color: var(--brand);
+}
+.mp__callbtn svg {
+  width: 26px;
+  height: 26px;
+}
+
+.mp__cap {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  padding: var(--s-5) var(--s-7);
+  background: var(--surface-0);
+  border-bottom: var(--border-width) solid var(--border);
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+.mp__cap svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  color: var(--brand-muted);
+}
+.mp__cap--warn svg {
+  color: var(--warning);
+}
+.mp__cap button {
+  color: var(--brand);
+  font-weight: var(--fw-semibold);
+}
+
+.mp__scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--s-7) var(--s-8) var(--s-9);
+}
+
+.mp__composer {
+  flex: 0 0 auto;
+  padding: var(--s-7) var(--s-8) var(--s-8);
+  background: var(--surface-1);
+}
+
+/* --- Members / pickers -------------------------------------------------- */
+.mp__members {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  margin-top: var(--s-7);
+  max-height: 46vh;
+  overflow-y: auto;
+}
+.mp__member {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  padding: var(--s-4) var(--s-5);
+  border-radius: var(--r-sm);
+}
+.mp__member:hover {
+  background: var(--surface-2);
+}
+.mp__membername {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: var(--fs-body);
+  color: var(--text-1);
+}
+.mp__memberhandle {
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+.mp__picker {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+  max-height: 56vh;
+  overflow-y: auto;
+}
+.mp__picker .vrow {
+  width: 100%;
+}
+
+@media (max-width: 899px) {
+  .mp {
+    grid-template-columns: minmax(0, 1fr);
+    height: calc(100dvh - var(--header-h) - 60px);
+  }
+  /* One pane at a time on small screens. */
+  .mp__thread {
+    display: none;
+  }
+  .mp.is-threadopen .mp__list {
+    display: none;
+  }
+  .mp.is-threadopen .mp__thread {
+    display: flex;
+  }
+  .mp__back {
+    display: grid;
+  }
+  .mp__list {
+    border-right: 0;
+  }
+}
+@media (max-width: 599px) {
+  .mp__scroll {
+    padding: var(--s-6) var(--s-6) var(--s-8);
+  }
+  .mp__composer {
+    padding: var(--s-6);
+  }
+  .msg__stack {
+    max-width: 84%;
+  }
+}

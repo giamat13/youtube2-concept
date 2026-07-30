@@ -1,0 +1,161 @@
+/* YouTube 2 — YouTube VIP. Tokens only; see DESIGN-SYSTEM.md.
+   Under the gold theme --gold-sheen becomes a metallic gradient, so the hero
+   badge changes character without a single extra rule here. */
+
+.vip {
+  max-width: 880px;
+}
+
+.vip__hero {
+  display: grid;
+  justify-items: center;
+  gap: var(--s-6);
+  padding: var(--s-12) var(--s-9);
+  text-align: center;
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--brand-muted);
+  border-radius: var(--r-lg);
+}
+.vip__badge {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 88px;
+  border-radius: var(--r-circle);
+  background: var(--gold-sheen);
+  color: var(--brand-ink);
+  box-shadow: var(--glow-brand-soft);
+}
+.vip__badge svg {
+  width: 52px;
+  height: 52px;
+}
+.vip__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-display);
+  font-weight: var(--fw-extrabold);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tr-display);
+  color: var(--brand);
+}
+.vip__lede {
+  max-width: 52ch;
+  font-size: var(--fs-body-lg);
+  line-height: 1.4;
+  color: var(--text-2);
+}
+
+/* A paid tier drops its price summary and card step inside this block; the
+   activate button stays the last step either way. */
+.vip__state {
+  display: grid;
+  justify-items: center;
+  gap: var(--s-6);
+  margin-top: var(--s-7);
+}
+.vip__price {
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  color: var(--text-1);
+}
+.vip__note {
+  max-width: 56ch;
+  font-size: var(--fs-meta);
+  line-height: 1.45;
+  color: var(--text-3);
+}
+.vip__on {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  color: var(--brand);
+}
+.vip__on svg {
+  width: 24px;
+  height: 24px;
+}
+
+.vip__perks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--s-6);
+  margin-top: var(--s-10);
+}
+.vip__perk {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-6);
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+}
+.vip__perk.is-on {
+  border-color: var(--brand-muted);
+}
+.vip__perkicon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  flex: 0 0 auto;
+  border-radius: var(--r-sm);
+  background: var(--surface-2);
+  color: var(--text-3);
+}
+.vip__perk.is-on .vip__perkicon {
+  background: var(--brand-surface);
+  color: var(--brand);
+}
+.vip__perkicon svg {
+  width: 22px;
+  height: 22px;
+}
+.vip__perktitle {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  flex-wrap: wrap;
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.vip__perkbody {
+  margin-top: var(--s-4);
+  font-size: var(--fs-meta);
+  line-height: 1.5;
+  color: var(--text-2);
+}
+
+.vip__settings {
+  margin-top: var(--s-10);
+  padding: var(--s-9);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-lg);
+}
+.vip__locked {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  font-size: var(--fs-body);
+  color: var(--text-3);
+}
+.vip__locked svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 599px) {
+  .vip__hero {
+    padding: var(--s-10) var(--s-7);
+  }
+  .vip__perks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .vip__settings {
+    padding: var(--s-8) var(--s-7);
+  }
+}

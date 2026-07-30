@@ -1,0 +1,136 @@
+/* YouTube 2 — Channel (the creator surface). Tokens only; see DESIGN-SYSTEM.md.
+   Deliberately shaped differently from the Profile: banner, subscriber count and
+   upload tabs, so the two never read as the same page. */
+
+.ch__banner {
+  aspect-ratio: 16 / 5;
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: var(--surface-2);
+}
+.ch__bannerflat {
+  width: 100%;
+  height: 100%;
+  background: var(--surface-2);
+}
+
+.ch__head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--s-9);
+  align-items: start;
+  margin-top: calc(var(--s-13) * -1);
+  padding: 0 var(--s-8);
+}
+.ch__head > .avatar {
+  box-shadow: 0 0 0 4px var(--surface-1);
+}
+.ch__id {
+  min-width: 0;
+  padding-top: var(--s-13);
+}
+.ch__name {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-extrabold);
+  line-height: var(--lh-h1);
+  letter-spacing: var(--tr-h1);
+  color: var(--text-1);
+}
+.ch__meta {
+  margin-top: var(--s-4);
+  font-size: var(--fs-body);
+  color: var(--text-3);
+}
+.ch__desc {
+  max-width: 70ch;
+  margin-top: var(--s-5);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-2);
+}
+.ch__more {
+  margin-top: var(--s-3);
+  font-size: var(--fs-meta);
+  font-weight: var(--fw-semibold);
+  color: var(--brand);
+}
+.ch__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-6);
+  padding-top: var(--s-13);
+  min-width: 240px;
+}
+.ch__club {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding: var(--s-6);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+}
+.ch__clubnote {
+  font-size: var(--fs-caption);
+  line-height: 1.4;
+  color: var(--text-3);
+}
+
+.ch__sort {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  margin: var(--s-8) 0;
+}
+.ch__sortlabel {
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+
+.ch__about {
+  margin-top: var(--s-9);
+  max-width: 76ch;
+}
+.ch__aboutdesc {
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-body-lg);
+  color: var(--text-2);
+  white-space: pre-wrap;
+}
+.ch__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-10);
+  margin-top: var(--s-9);
+}
+
+@media (max-width: 1099px) {
+  .ch__head {
+    grid-template-columns: auto minmax(0, 1fr);
+    padding: 0 var(--s-6);
+  }
+  .ch__actions {
+    grid-column: 1 / -1;
+    padding-top: 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+  .ch__club {
+    flex: 1 1 300px;
+  }
+}
+@media (max-width: 599px) {
+  .ch__head {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: calc(var(--s-11) * -1);
+    padding: 0;
+  }
+  .ch__id {
+    padding-top: var(--s-6);
+  }
+  .ch__actions .btn {
+    flex: 1 1 auto;
+  }
+}

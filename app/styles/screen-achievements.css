@@ -1,0 +1,136 @@
+/* YouTube 2 — Achievements. Tokens only; see DESIGN-SYSTEM.md.
+   Tier is expressed with existing border/brand tokens rather than four new
+   colours, so the gold VIP swap keeps working. */
+
+.ach__summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-10);
+}
+.ach__controls {
+  margin: var(--s-8) 0;
+}
+
+.ach__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--s-6);
+}
+.ach__tile {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-7);
+  width: 100%;
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+  text-align: left;
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.ach__tile:hover {
+  border-color: var(--border-strong);
+}
+.ach__tile.is-done[data-tier="gold"],
+.ach__tile.is-done[data-tier="platinum"] {
+  border-color: var(--brand);
+}
+.ach__tile.is-done[data-tier="silver"] {
+  border-color: var(--border-strong);
+}
+
+.ach__well {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  flex: 0 0 auto;
+  border-radius: var(--r-circle);
+  background: var(--surface-2);
+  color: var(--text-3);
+}
+.ach__tile.is-done .ach__well {
+  background: var(--brand-surface);
+}
+.ach__well svg {
+  width: 24px;
+  height: 24px;
+}
+.ach__emoji {
+  font-size: 28px;
+  line-height: 1;
+}
+/* Locked tiles read quieter, but text stays at readable contrast — only the
+   artwork is desaturated. */
+.ach__tile:not(.is-done) .ach__emoji {
+  filter: grayscale(1);
+  opacity: 0.75;
+}
+
+.ach__body {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-3);
+}
+.ach__name {
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.ach__tile:not(.is-done) .ach__name {
+  color: var(--text-2);
+}
+.ach__desc {
+  font-size: var(--fs-meta);
+  line-height: 1.45;
+  color: var(--text-3);
+}
+.ach__when {
+  font-size: var(--fs-caption);
+  color: var(--brand);
+}
+.ach__prog {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  margin-top: var(--s-2);
+}
+.ach__prog .meter {
+  flex: 1 1 auto;
+}
+.ach__count {
+  flex: 0 0 auto;
+  font-family: var(--font-mono);
+  font-size: var(--fs-caption);
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+.ach__tier {
+  flex: 0 0 auto;
+}
+
+.ach__detail {
+  padding: var(--s-6) var(--s-7);
+  margin-top: var(--s-2);
+  background: var(--surface-2);
+  border-radius: var(--r-md);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-2);
+}
+.ach__detailmeta {
+  margin-top: var(--s-4);
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+
+@media (max-width: 599px) {
+  .ach__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ach__summary {
+    gap: var(--s-8);
+  }
+}

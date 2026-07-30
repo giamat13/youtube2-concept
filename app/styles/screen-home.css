@@ -1,0 +1,81 @@
+/* YouTube 2 — Home screen. Tokens only; see DESIGN-SYSTEM.md. */
+
+/* "Recommended for you" is white with no chevron; linked rows are teal with
+   one. Keeping that difference is what makes drill-in rows read as drill-in. */
+.section__title--plain {
+  color: var(--text-1);
+  font-size: var(--fs-section);
+  font-weight: var(--fw-bold);
+  line-height: var(--lh-section);
+}
+.section__aside {
+  margin-left: auto;
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+
+/* --- Set-up panel for a fresh account ---------------------------------- */
+.home-start {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: var(--s-9);
+  align-items: start;
+  margin-bottom: var(--s-10);
+}
+.home-start__main,
+.home-start__demo {
+  padding: var(--s-9);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-lg);
+}
+.home-start__demo {
+  border-color: var(--brand-muted);
+}
+.home-start__lede {
+  max-width: 56ch;
+  margin-top: var(--s-6);
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-body-lg);
+  color: var(--text-2);
+}
+.home-start__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-6);
+  margin-top: var(--s-9);
+}
+.home-start__demoTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--s-4);
+  font-size: var(--fs-body-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--brand);
+}
+.home-start__demoTitle svg {
+  width: 20px;
+  height: 20px;
+  flex: 0 0 auto;
+}
+.home-start__demoBody {
+  margin: var(--s-6) 0 var(--s-8);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-2);
+}
+
+@media (max-width: 1199px) {
+  .home-start {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 599px) {
+  .home-start__main,
+  .home-start__demo {
+    padding: var(--s-8) var(--s-7);
+  }
+  .home-start__actions .btn {
+    width: 100%;
+  }
+}

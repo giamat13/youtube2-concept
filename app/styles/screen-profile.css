@@ -1,0 +1,238 @@
+/* YouTube 2 — Profile (you as a viewer). Tokens only; see DESIGN-SYSTEM.md. */
+
+.pr__head {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: var(--s-9);
+  align-items: start;
+}
+.pr__id {
+  min-width: 0;
+}
+.pr__name {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-extrabold);
+  line-height: var(--lh-h1);
+  letter-spacing: var(--tr-h1);
+  color: var(--text-1);
+}
+.pr__handle {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  flex-wrap: wrap;
+  margin-top: var(--s-4);
+  font-size: var(--fs-body);
+  color: var(--text-3);
+}
+.pr__bio {
+  max-width: 70ch;
+  margin-top: var(--s-6);
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-body-lg);
+  color: var(--text-2);
+  white-space: pre-wrap;
+}
+.pr__bio--empty {
+  color: var(--text-3);
+}
+.pr__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-10);
+  margin-top: var(--s-8);
+}
+.pr__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-6);
+  min-width: 220px;
+}
+.pr__channel {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  padding: var(--s-6);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+  color: var(--text-2);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.pr__channel:hover {
+  border-color: var(--brand);
+  color: var(--text-2);
+}
+.pr__channel > svg {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  color: var(--brand);
+}
+.pr__channel span {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.pr__channel strong {
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.pr__channel em {
+  font-size: var(--fs-caption);
+  font-style: normal;
+  color: var(--text-3);
+}
+
+.pr__edit {
+  margin-top: var(--s-7);
+  max-width: 560px;
+}
+.pr__editactions {
+  display: flex;
+  gap: var(--s-6);
+  margin-top: var(--s-7);
+}
+.pr__note {
+  max-width: 70ch;
+  margin-bottom: var(--s-6);
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+
+/* --- Achievements showcase --------------------------------------------- */
+.pr__achs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--s-6);
+}
+.pr__ach {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-4);
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+}
+/* Tier is carried by border weight using existing tokens, so the gold VIP swap
+   keeps working without four extra colours. */
+.pr__ach[data-tier="gold"],
+.pr__ach[data-tier="platinum"] {
+  border-color: var(--brand);
+}
+.pr__ach[data-tier="silver"] {
+  border-color: var(--border-strong);
+}
+.pr__achemoji {
+  font-size: 30px;
+  line-height: 1;
+}
+.pr__achname {
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+
+/* --- Playlists ---------------------------------------------------------- */
+.pr__playlists {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--s-6);
+}
+.pr__playlist {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding: var(--s-5);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+  color: inherit;
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.pr__playlist:hover {
+  border-color: var(--border-strong);
+  color: inherit;
+}
+.pr__plthumb {
+  aspect-ratio: 16 / 9;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--surface-2);
+}
+.pr__plname {
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.pr__plmeta {
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+
+/* --- Subscriptions ------------------------------------------------------ */
+.pr__subs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: var(--s-6);
+}
+.pr__sub {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s-4);
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-md);
+  text-align: center;
+  color: inherit;
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.pr__sub:hover {
+  border-color: var(--border-strong);
+  color: inherit;
+}
+.pr__subname {
+  max-width: 100%;
+  font-size: var(--fs-title);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.pr__submeta {
+  font-size: var(--fs-caption);
+  color: var(--text-3);
+}
+
+@media (max-width: 1099px) {
+  .pr__head {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .pr__actions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+  .pr__channel {
+    flex: 1 1 280px;
+  }
+}
+@media (max-width: 599px) {
+  .pr__head {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: start;
+  }
+  .pr__stats {
+    gap: var(--s-8);
+  }
+  .pr__actions .btn {
+    flex: 1 1 auto;
+  }
+}

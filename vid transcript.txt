@@ -1,0 +1,640 @@
+00:00 YouTube is the largest video streaming
+00:02 
+
+00:02 service in the world. [music] As such,
+00:06 
+
+00:06 it makes a whole lot of money. And as
+00:08 
+
+00:08 with anything that makes a whole lot of
+00:10 
+
+00:10 money, it's bound to get a sequel
+00:12 
+
+00:12 eventually. But over the years, all
+00:14 
+
+00:14 we've seen is YouTube TV, YouTube Music,
+00:18 
+
+00:18 YouTube Kids. [music] Where is YouTube
+00:22 
+
+00:22 2?
+00:23 
+
+00:23 Well, it doesn't matter because today
+00:25 
+
+00:25 I'm going to make YouTube 2. That's
+00:28 
+
+00:28 right. I will be designing a whole new
+00:31 
+
+00:31 YouTube [music] platform with plenty of
+00:33 
+
+00:33 new features, improvements, and a whole
+00:36 
+
+00:36 new video watching experience.
+00:41 
+
+00:41 >> [music]
+00:48 
+
+00:48 >> Before I started designing anything, I
+00:51 
+
+00:51 had to figure out one thing.
+00:53 
+
+00:53 What would a YouTube sequel even do?
+00:56 
+
+00:56 A true sequel needs a gimmick. Something
+00:60 
+
+00:60 big. Something that fundamentally
+01:02 
+
+01:02 changes the way people use the platform.
+01:06 
+
+01:06 I spent days trying to think of one.
+01:08 
+
+01:08 Honestly, [music] I came close to
+01:10 
+
+01:10 scrapping the entire project. And then
+01:13 
+
+01:13 it hit me.
+01:14 
+
+01:14 Friendship.
+01:16 
+
+01:16 >> [cheering]
+01:18 
+
+01:18 >> Think about it.
+01:19 
+
+01:19 >> [music]
+01:19 
+
+01:19 >> One of the best YouTube experiences is
+01:22 
+
+01:22 getting together with all your friends
+01:24 
+
+01:24 to watch car crash compilations
+01:26 
+
+01:26 together. So, what if YouTube 2 was
+01:29 
+
+01:29 built around [music] that idea? Imagine
+01:31 
+
+01:31 seeing what your friends are watching in
+01:33 
+
+01:33 real time, joining them [music]
+01:35 
+
+01:35 instantly, watching videos together from
+01:38 
+
+01:38 across the world, even seeing their
+01:41 
+
+01:41 reactions while you watch. That's the
+01:43 
+
+01:43 foundation of YouTube 2. Now,
+01:46 
+
+01:46 considering you do have friends and
+01:49 
+
+01:49 you're not a sad, lonely child like me,
+01:52 
+
+01:52 you can add them to the friends tab
+01:54 
+
+01:54 using your contacts or by searching
+01:56 
+
+01:56 [music]
+01:56 
+
+01:56 directly on the site. Once you've added
+01:60 
+
+01:60 someone, you'll be able to see when
+02:02 
+
+02:02 they're online and if they choose to
+02:04 
+
+02:04 share what they're currently watching.
+02:07 
+
+02:07 If your friend is watching a video, you
+02:09 
+
+02:09 can jump right in and watch alongside
+02:12 
+
+02:12 them.
+02:13 
+
+02:13 YouTube 2 will even have a section
+02:15 
+
+02:15 recommending videos based on what your
+02:17 
+
+02:17 friends enjoy, which is great until you
+02:20 
+
+02:20 find out how much your friends like ASMR
+02:23 
+
+02:23 furry roleplay.
+02:24 
+
+02:24 >> [music]
+02:24 
+
+02:24 >> Depending on who your friends are, this
+02:26 
+
+02:26 could be the worst feature ever.
+02:29 
+
+02:29 Of course, a social feature wouldn't be
+02:32 
+
+02:32 complete without messaging.
+02:34 
+
+02:34 The new chat system lets you send
+02:37 
+
+02:37 messages, share videos, and create group
+02:40 
+
+02:40 chats
+02:40 
+
+02:40 >> [music]
+02:41 
+
+02:41 >> with up to 30 people. Speaking of
+02:44 
+
+02:44 groups, let's talk about watch parties.
+02:46 
+
+02:46 >> [music]
+02:46 
+
+02:46 >> Watch parties let up to 30 people watch
+02:49 
+
+02:49 a video together in real time. Think of
+02:52 
+
+02:52 Discord screen sharing, except it's
+02:54 
+
+02:54 [music] actually built into the
+02:56 
+
+02:56 platform. Everyone can change captions,
+02:59 
+
+02:59 adjust [music] video quality, and
+03:01 
+
+03:01 customize their viewing experience
+03:04 
+
+03:04 without ruining [music] the experience
+03:05 
+
+03:05 for everyone else. YouTube 2 also
+03:08 
+
+03:08 introduces channel clubs. These are
+03:11 
+
+03:11 different than channel memberships.
+03:13 
+
+03:13 They're like a large public group chat
+03:15 
+
+03:15 for fans of a channel. Every creator can
+03:18 
+
+03:18 have their own club where fans can hang
+03:20 
+
+03:20 out, share [music] fan art, discuss
+03:22 
+
+03:22 videos, and more. Just like the
+03:24 
+
+03:24 community feature on current YouTube,
+03:27 
+
+03:27 only 1,000 times better.
+03:29 
+
+03:29 Channel clubs also introduces one of my
+03:32 
+
+03:32 [music] favorite features, the bounty
+03:34 
+
+03:34 board. Have a video idea? Throw it on
+03:37 
+
+03:37 the board. Other fans can vote on it,
+03:39 
+
+03:39 pushing the best ideas to the top where
+03:41 
+
+03:41 creators can actually see them. I know
+03:44 
+
+03:44 many creators get their best video ideas
+03:46 
+
+03:46 from comments, so bounty boards are just
+03:48 
+
+03:48 a way [music] to streamline that
+03:50 
+
+03:50 process. But we're not done with the
+03:52 
+
+03:52 friendship features. Introducing
+03:54 
+
+03:54 reactions. With reactions, you can leave
+03:57 
+
+03:57 notes and emoticons directly on specific
+04:01 
+
+04:01 moments in a video. Hit the react
+04:03 
+
+04:03 button, pick a timestamp, and leave your
+04:05 
+
+04:05 mark for your friends to discover later.
+04:08 
+
+04:08 Maybe your friend leaves a laughing
+04:10 
+
+04:10 emoji on an inside joke, or they just
+04:13 
+
+04:13 leave 30 profanities.
+04:18 
+
+04:18 Either way, you'll see exactly where
+04:20 
+
+04:20 your friends reacted as you watch.
+04:23 
+
+04:23 Oh, and let's address the elephant in
+04:25 
+
+04:25 [music] the room.
+04:26 
+
+04:26 >> What is wrong with you?
+04:29 
+
+04:29 Why are you blue?
+04:30 
+
+04:30 >> I changed the color scheme. The red was
+04:33 
+
+04:33 nice, but this is not YouTube one
+04:35 
+
+04:35 anymore. This is the future, and the
+04:38 
+
+04:38 future is electric teal. I tried a few
+04:41 
+
+04:41 different colors here, but this one
+04:43 
+
+04:43 really stood out to me. Just look at how
+04:45 
+
+04:45 it pops off the screen.
+04:48 
+
+04:48 The electric teal color is used all
+04:50 
+
+04:50 throughout the site to make it look cool
+04:53 
+
+04:53 and technologically impressive.
+04:56 
+
+04:56 You may have also seen this. If you're
+04:58 
+
+04:58 not a creator, you may not recognize
+05:01 
+
+05:01 categories.
+05:03 
+
+05:03 Basically, categories are selected on
+05:05 
+
+05:05 the creator page to tell YouTube what
+05:07 
+
+05:07 kind of video you've made. But the
+05:09 
+
+05:09 average viewer can't see this until now.
+05:12 
+
+05:12 Not only are there more categories than
+05:15 
+
+05:15 ever, there are now little icons to show
+05:17 
+
+05:17 what category a video belongs to.
+05:21 
+
+05:21 But besides friends, what if YouTube 2
+05:23 
+
+05:23 also prioritize customization?
+05:27 
+
+05:27 You can now change the background of the
+05:28 
+
+05:28 home page for a variety of different
+05:30 
+
+05:30 designs, and even upload your own image.
+05:35 
+
+05:35 You can also apply filters to videos.
+05:37 
+
+05:37 [music]
+05:37 
+
+05:37 Ever wanted to watch something in
+05:39 
+
+05:39 monochrome or negative colors? Now you
+05:42 
+
+05:42 can. Now, one thing YouTube strives on
+05:45 
+
+05:45 is keeping you engaged on the site. This
+05:47 
+
+05:47 is why YouTube 2 introduces [music]
+05:49 
+
+05:49 achievements.
+05:52 
+
+05:52 Viewers can unlock achievements for all
+05:54 
+
+05:54 kinds of things. Watching hundreds of
+05:56 
+
+05:56 videos, [music]
+05:57 
+
+05:57 exploring different categories, joining
+05:59 
+
+05:59 watch parties, making friends, even
+06:02 
+
+06:02 staying in a watch party for hours on
+06:04 
+
+06:04 end.
+06:06 
+
+06:06 Creators get their own separate
+06:07 
+
+06:07 achievements system, too.
+06:10 
+
+06:10 Things like hitting subscriber
+06:11 
+
+06:11 milestones, uploading consistently,
+06:13 
+
+06:13 [music] or getting a lot of views.
+06:16 
+
+06:16 Everyone can see your achievements on
+06:18 
+
+06:18 [music] your account page, so you can
+06:20 
+
+06:20 flex just how unemployed you are.
+06:22 
+
+06:22 Speaking of profiles, YouTube 2 [music]
+06:25 
+
+06:25 separates your profile from your
+06:26 
+
+06:26 channel. Your channel is still where you
+06:28 
+
+06:28 upload videos and pretend to be famous,
+06:31 
+
+06:31 but your profile is all about you as a
+06:34 
+
+06:34 viewer. You can write a bio, show off
+06:36 
+
+06:36 your public playlists, and even let
+06:38 
+
+06:38 people see what channels you're
+06:40 
+
+06:40 subscribed to, which is a great way to
+06:42 
+
+06:42 meet people with similar interests.
+06:45 
+
+06:45 And of [music] course, this is where all
+06:47 
+
+06:47 your achievements are displayed for the
+06:49 
+
+06:49 entire world to see. But what about
+06:52 
+
+06:52 YouTube Premium? Premium is a pretty
+06:54 
+
+06:54 great feature. By paying a subscription,
+06:56 
+
+06:56 you can remove all ads and gain some
+06:59 
+
+06:59 extra features.
+07:01 
+
+07:01 But will YouTube 2 have Premium?
+07:03 
+
+07:03 No.
+07:05 
+
+07:05 Instead, it will have YouTube VIP, which
+07:08 
+
+07:08 is the exact same idea, but it makes you
+07:11 
+
+07:11 feel special. Besides removing all ads
+07:14 
+
+07:14 from YouTube and YouTube 2, YouTube VIP
+07:17 
+
+07:17 changes all of YouTube 2's teal branding
+07:20 
+
+07:20 to shiny gold, which can be turned off
+07:22 
+
+07:22 if you like the teal better, and I
+07:24 
+
+07:24 wouldn't blame you.
+07:26 
+
+07:26 YouTube VIP also gives you a few other
+07:29 
+
+07:29 cool features, like adding more than 30
+07:31 
+
+07:31 people to a group chat. You also have
+07:34 
+
+07:34 access to more [music] customization,
+07:36 
+
+07:36 more filters, classic YouTube style, and
+07:39 
+
+07:39 profile borders. Every video on YouTube
+07:43 
+
+07:43 1 is automatically ported to YouTube 2,
+07:46 
+
+07:46 but many videos are YouTube 2
+07:49 
+
+07:49 exclusives. [music]
+07:50 
+
+07:50 Well, that's about it for YouTube 2.
+07:52 
+
+07:52 What do you think? Is this a worthy
+07:54 
+
+07:54 sequel to the video streaming giant?
+07:57 
+
+07:57 And if it was up to you, what would you
+07:59 
+
+07:59 add to YouTube 2? Let me know.
+08:02 
+
+08:02 Oh, and I know the subscribe button
+08:03 
+
+08:03 isn't blue on the site you're watching
+08:05 
+
+08:05 on, but do you think you could [music]
+08:07 
+
+08:07 still press it for me?
+08:09 
+
+08:09 Please?
+08:12 
+
+08:12 Oh, and YouTube, if you're seeing this,
+08:14 
+
+08:14 [music] give me a call and we can
+08:16 
+
+08:16 discuss my starting salary.
+08:18 
+
+08:18 Okay, bye-bye.
+08:22 
+
+08:22 >> [music]
+08:32 
+
+08:32 [music]
+08:37 
+
+08:37 [music]

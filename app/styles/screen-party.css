@@ -1,0 +1,491 @@
+/* YouTube 2 — Watch Party. Tokens only; see DESIGN-SYSTEM.md.
+   Three columns, as in the reference: player, participant tiles, then settings
+   and chat stacked. The magenta --status-party accent is the only colour allowed
+   to compete with the brand, and only here. */
+
+.pty {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px 340px;
+  grid-template-areas:
+    "head head head"
+    "stage people side";
+  gap: var(--s-8);
+  align-items: start;
+}
+
+/* --- Header ------------------------------------------------------------- */
+.pty__head {
+  grid-area: head;
+}
+.pty__headtop {
+  display: flex;
+  align-items: center;
+  gap: var(--s-8);
+  flex-wrap: wrap;
+}
+.pty__name {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-extrabold);
+  line-height: var(--lh-h1);
+  letter-spacing: var(--tr-h1);
+  color: var(--text-1);
+  min-width: 0;
+}
+.pty__count {
+  font-size: var(--fs-body-lg);
+  color: var(--text-2);
+}
+.pty__headbottom {
+  display: flex;
+  align-items: center;
+  gap: var(--s-8);
+  flex-wrap: wrap;
+  margin-top: var(--s-6);
+}
+.pty__badge {
+  padding: var(--s-4) var(--s-8);
+  border-radius: var(--r-md);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tr-h3);
+  text-transform: none;
+  box-shadow: var(--glow-party);
+}
+.pty__host {
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-regular);
+  color: var(--text-3);
+}
+.pty__host strong {
+  font-weight: var(--fw-bold);
+  color: var(--text-1);
+}
+
+.pty__stage {
+  grid-area: stage;
+  min-width: 0;
+}
+.pty__people {
+  grid-area: people;
+  min-width: 0;
+  position: sticky;
+  top: 0;
+}
+.pty__side {
+  grid-area: side;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-8);
+  position: sticky;
+  top: 0;
+}
+
+/* --- Participant tiles -------------------------------------------------- */
+.pty__tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--s-2);
+  padding: var(--s-2);
+  max-height: 46vh;
+  overflow-y: auto;
+}
+.pty__tile {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--r-sm);
+  overflow: hidden;
+  background: var(--surface-2);
+}
+.pty__tile.is-host {
+  box-shadow: inset 0 0 0 2px var(--status-party);
+}
+.pty__tileart {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  background: var(--surface-sunken);
+}
+.pty__camoff {
+  opacity: 0.6;
+}
+.pty__hosttag {
+  position: absolute;
+  top: var(--s-2);
+  left: var(--s-2);
+  padding: var(--s-1) var(--s-4);
+  border-radius: var(--r-xs);
+  background: var(--status-party);
+  color: #fff;
+  font-size: var(--fs-micro);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--tr-micro);
+  text-transform: uppercase;
+}
+.pty__tilename {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: var(--s-2) var(--s-4);
+  background: var(--overlay-chip);
+  color: var(--text-1);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-medium);
+}
+.pty__muted {
+  position: absolute;
+  top: var(--s-2);
+  right: var(--s-2);
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: var(--r-circle);
+  background: var(--overlay-chip);
+  color: var(--danger);
+}
+.pty__muted svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* --- Reaction strip ----------------------------------------------------- */
+.pty__emotes {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  flex-wrap: wrap;
+}
+.pty__emote {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-circle);
+  background: var(--surface-2);
+  font-size: 20px;
+  line-height: 1;
+  transition: transform var(--dur-fast) var(--ease-spring),
+    background var(--dur-fast) var(--ease-out);
+}
+.pty__emote:hover {
+  background: var(--surface-3);
+  transform: scale(1.12);
+}
+.pty__emote--more {
+  color: var(--text-1);
+}
+.pty__emote--more svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Floating emotes over the stage. */
+.pty__floats {
+  position: fixed;
+  inset: auto 0 0 0;
+  height: 60vh;
+  pointer-events: none;
+  z-index: 50;
+}
+.pty__float {
+  position: absolute;
+  bottom: 0;
+  font-size: 34px;
+  line-height: 1;
+  animation: float-up 2200ms var(--ease-out) forwards;
+}
+@keyframes float-up {
+  from {
+    transform: translateY(0) scale(0.6);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(-12vh) scale(1);
+  }
+  to {
+    transform: translateY(-52vh) scale(1.1);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pty__float {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* --- Settings rows ------------------------------------------------------ */
+.pty__yours {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-4);
+  margin-bottom: var(--s-7);
+  font-size: var(--fs-meta);
+  line-height: 1.45;
+  color: var(--text-3);
+}
+.pty__yours svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  color: var(--brand-muted);
+}
+.pty__setting {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  width: 100%;
+  padding: var(--s-6) 0;
+  border-bottom: var(--border-width) solid var(--border-subtle);
+  text-align: left;
+}
+.pty__setting:last-child {
+  border-bottom: 0;
+}
+.pty__settingicon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: var(--r-sm);
+  color: var(--text-3);
+}
+.pty__settingicon.is-on {
+  color: var(--brand);
+}
+.pty__settingicon svg {
+  width: 26px;
+  height: 26px;
+}
+.pty__settinglabel {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-regular);
+  color: var(--text-1);
+}
+.pty__settingvalue {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  flex: 0 0 auto;
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-medium);
+  color: var(--text-1);
+}
+.pty__settingvalue svg {
+  width: 20px;
+  height: 20px;
+}
+.pty__settingvalue[aria-pressed="true"] {
+  color: var(--brand);
+}
+.pty__setting--link .pty__settinglabel {
+  font-weight: var(--fw-bold);
+}
+.pty__setting--link svg {
+  width: 22px;
+  height: 22px;
+  color: var(--text-1);
+  flex: 0 0 auto;
+}
+
+/* --- Party chat --------------------------------------------------------- */
+.pty__chat {
+  flex: 1 1 auto;
+  min-height: 260px;
+}
+.pty__chatlog {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  padding: var(--s-7);
+  max-height: 34vh;
+  overflow-y: auto;
+}
+.pty__chatempty {
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+.pty__msg {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-5);
+  min-width: 0;
+}
+.pty__msg .avatar {
+  align-self: center;
+}
+.pty__msgwho {
+  flex: 0 0 auto;
+  font-size: var(--fs-title);
+  font-weight: var(--fw-bold);
+  color: var(--text-1);
+}
+.pty__msgtext {
+  min-width: 0;
+  font-size: var(--fs-title);
+  color: var(--text-2);
+  overflow-wrap: anywhere;
+}
+
+.pty__composer {
+  display: flex;
+  align-items: center;
+  gap: var(--s-5);
+  height: 40px;
+  padding: 0 var(--s-6);
+  background: var(--surface-2);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-pill);
+  transition: box-shadow var(--dur-fast) var(--ease-out);
+}
+.pty__composer:focus-within {
+  box-shadow: var(--glow-brand);
+}
+.pty__composer input {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: var(--fs-meta);
+  color: var(--text-1);
+}
+.pty__chattool {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  color: var(--text-3);
+}
+.pty__chattool:hover {
+  color: var(--brand);
+}
+.pty__chattool svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* --- Responsive --------------------------------------------------------- */
+@media (max-width: 1399px) {
+  .pty {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    grid-template-areas:
+      "head head"
+      "stage people"
+      "side side";
+  }
+  .pty__side {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .pty__side > .panel {
+    flex: 1 1 320px;
+  }
+}
+@media (max-width: 1099px) {
+  .pty {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "head"
+      "stage"
+      "people"
+      "side";
+  }
+  .pty__people {
+    position: static;
+  }
+  .pty__tiles {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    max-height: none;
+  }
+}
+@media (max-width: 599px) {
+  .pty__headtop,
+  .pty__headbottom {
+    gap: var(--s-5);
+  }
+  .pty__badge,
+  .pty__host,
+  .pty__settinglabel,
+  .pty__settingvalue {
+    font-size: var(--fs-body-lg);
+  }
+  .pty__side {
+    flex-direction: column;
+  }
+}
+
+/* ======================================================================== */
+/* Parties list                                                              */
+/* ======================================================================== */
+.pl-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-6);
+}
+.pl-card {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr) auto;
+  gap: var(--s-8);
+  align-items: center;
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-lg);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.pl-card:hover {
+  border-color: var(--status-party);
+}
+.pl-card__thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--surface-2);
+}
+.pl-card__live {
+  position: absolute;
+  top: var(--s-4);
+  left: var(--s-4);
+}
+.pl-card__name {
+  font-size: var(--fs-title-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.pl-card__video {
+  margin-top: var(--s-3);
+  font-size: var(--fs-body);
+  color: var(--text-2);
+}
+.pl-card__meta {
+  margin-top: var(--s-3);
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+.pl-card__who {
+  display: flex;
+  align-items: center;
+  gap: var(--s-6);
+  margin-top: var(--s-6);
+}
+.pl-card__count {
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+
+@media (max-width: 899px) {
+  .pl-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .pl-card__actions .btn {
+    width: 100%;
+  }
+}

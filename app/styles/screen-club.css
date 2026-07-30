@@ -1,0 +1,278 @@
+/* YouTube 2 — Creator Clubs + Bounty Board. Tokens only; see DESIGN-SYSTEM.md.
+   The board's hero is where this screen spends its boldness: a large teal icon
+   and display-size title, with everything around it kept quiet. */
+
+/* --- Club header -------------------------------------------------------- */
+.club__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--s-9);
+  flex-wrap: wrap;
+}
+.club__id {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-8);
+  min-width: 0;
+}
+.club__idmeta {
+  min-width: 0;
+}
+.club__name {
+  font-family: var(--font-display);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-extrabold);
+  line-height: var(--lh-h1);
+  letter-spacing: var(--tr-h1);
+  color: var(--text-1);
+}
+.club__sub {
+  margin-top: var(--s-4);
+  font-size: var(--fs-body);
+  color: var(--text-3);
+}
+.club__sub a {
+  color: var(--text-brand);
+}
+.club__desc {
+  max-width: 68ch;
+  margin-top: var(--s-5);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-2);
+}
+.club__note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-4);
+  max-width: 76ch;
+  font-size: var(--fs-meta);
+  line-height: 1.45;
+  color: var(--text-3);
+}
+.club__note svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  color: var(--brand-muted);
+}
+
+/* --- Club chat ---------------------------------------------------------- */
+.club__chat {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-7);
+  margin-top: var(--s-8);
+}
+.club__log {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-7);
+  max-height: 56vh;
+  overflow-y: auto;
+  padding: var(--s-7);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-lg);
+}
+.club__msg {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-6);
+  min-width: 0;
+}
+.club__msgbody {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+}
+.club__msghead {
+  display: flex;
+  align-items: baseline;
+  gap: var(--s-5);
+}
+.club__msgwho {
+  font-size: var(--fs-title);
+  font-weight: var(--fw-bold);
+  color: var(--text-1);
+}
+.club__msgtime {
+  font-size: var(--fs-caption);
+  color: var(--text-3);
+}
+.club__msgtext {
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-2);
+  overflow-wrap: anywhere;
+}
+
+/* --- Bounty Board hero -------------------------------------------------- */
+.bb {
+  margin-top: var(--s-9);
+}
+.bb__hero {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-9);
+  margin-bottom: var(--s-10);
+}
+.bb__heroicon {
+  display: grid;
+  place-items: center;
+  width: 104px;
+  height: 104px;
+  flex: 0 0 auto;
+  border-radius: var(--r-circle);
+  background: var(--brand);
+  color: var(--brand-ink);
+  box-shadow: var(--glow-brand-soft);
+}
+.bb__heroicon svg {
+  width: 68px;
+  height: 68px;
+}
+.bb__herotext {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.bb__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-display);
+  font-weight: var(--fw-extrabold);
+  line-height: var(--lh-display);
+  letter-spacing: var(--tr-display);
+  color: var(--brand);
+}
+.bb__lede {
+  max-width: 62ch;
+  margin-top: var(--s-6);
+  font-size: var(--fs-body-lg);
+  line-height: 1.4;
+  color: var(--text-2);
+}
+
+.bb__new {
+  margin: var(--s-8) 0;
+}
+.bb__list {
+  display: flex;
+  flex-direction: column;
+}
+.bb__steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+  margin-bottom: var(--s-8);
+  padding-left: var(--s-9);
+  list-style: decimal;
+  font-size: var(--fs-body-lg);
+  line-height: var(--lh-body-lg);
+  color: var(--text-2);
+}
+.bb__steps li::marker {
+  color: var(--brand);
+  font-weight: var(--fw-bold);
+}
+
+/* The bounty row itself lives in components.css §7.9; only the author line and
+   the completed link need screen-level treatment. */
+.bounty__meta a {
+  color: var(--text-brand);
+}
+
+/* --- Clubs directory ---------------------------------------------------- */
+.cl-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--s-7);
+}
+.cl-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--s-7);
+  padding: var(--s-8);
+  background: var(--surface-0);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--r-lg);
+  transition: border-color var(--dur-fast) var(--ease-out);
+}
+.cl-card:hover {
+  border-color: var(--border-strong);
+}
+.cl-card__main {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-6);
+  color: inherit;
+  min-width: 0;
+}
+.cl-card__main:hover {
+  color: inherit;
+}
+.cl-card__meta {
+  min-width: 0;
+}
+.cl-card__name {
+  font-size: var(--fs-title-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-1);
+}
+.cl-card__main:hover .cl-card__name {
+  color: var(--brand);
+}
+.cl-card__stats {
+  margin-top: var(--s-3);
+  font-size: var(--fs-meta);
+  color: var(--text-3);
+}
+.cl-card__desc {
+  margin-top: var(--s-5);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-2);
+}
+.cl-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-6);
+  padding-top: var(--s-6);
+  border-top: var(--border-width) solid var(--border-subtle);
+}
+
+@media (max-width: 899px) {
+  .bb__hero {
+    gap: var(--s-7);
+  }
+  .bb__heroicon {
+    width: 72px;
+    height: 72px;
+  }
+  .bb__heroicon svg {
+    width: 46px;
+    height: 46px;
+  }
+  .bounty {
+    flex-wrap: wrap;
+    gap: var(--s-7);
+    padding: var(--s-7);
+  }
+}
+@media (max-width: 599px) {
+  .club__id {
+    gap: var(--s-6);
+  }
+  .club__actions {
+    width: 100%;
+  }
+  .club__actions .btn {
+    width: 100%;
+  }
+  .cl-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
